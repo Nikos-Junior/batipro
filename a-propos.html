@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos et méthode | BâtiPro Rénovation</title>
+<meta name="description" content="L'équipe BâtiPro Rénovation et sa méthode en cinq étapes, à Montréal.">
+<!-- DÉMO : retirer noindex avant la mise en ligne d'un vrai client -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%232C4C3B'/><path d='M6 17L16 8l10 9M10 15v10h12V15' fill='none' stroke='%23F9F8F6' stroke-width='2.5'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== BLOC COMMUN (identique sur toutes les pages) ===== */
+:root{--bg:#F9F8F6;--bg2:#FFF;--text:#1A1A1A;--muted:#5C5B57;--green:#2C4C3B;--orange:#C85A32;--orange-dark:#A94822;--line:#E5E2DC;--max:1440px;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:600}
+h1{font-size:clamp(2.4rem,6vw,5rem)}
+h2{font-size:clamp(1.8rem,3.6vw,3rem)}
+h3{font-size:1.2rem}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:var(--max);margin:auto;padding-inline:var(--pad)}
+.section{padding-block:clamp(64px,9vw,128px)}
+.white{background:var(--bg2)}
+.eyebrow{display:block;color:var(--green);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:14px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.head h2{max-width:720px}
+.btn{display:inline-block;padding:14px 24px;border-radius:4px;border:1px solid var(--green);text-decoration:none;font-weight:600;transition:.2s}
+.btn-primary{background:var(--orange-dark);border-color:var(--orange-dark);color:#fff}
+.btn-primary:hover{background:#8C3B1B}
+.btn-ghost:hover{background:var(--green);color:#fff}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px;z-index:100}
+.skip:focus{left:12px}
+header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid transparent;transition:.25s}
+header.scrolled{border-color:var(--line);background:rgba(255,255,255,.96)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;text-decoration:none}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{text-decoration:none;font-weight:500;padding-block:8px;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current=page]{border-color:var(--orange)}
+.bar .btn{padding:10px 18px}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:4px;padding:8px 12px;font:inherit;font-weight:600;cursor:pointer}
+footer{background:#17211B;color:#D9DED9;padding-block:64px 100px}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:36px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+footer ul{list-style:none}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.copy{border-top:1px solid #34423A;margin-top:40px;padding-top:20px;font-size:.85rem}
+.wa{position:fixed;right:18px;bottom:18px;z-index:40;background:#0F6B45;color:#fff;padding:13px 20px;border-radius:40px;text-decoration:none;font-weight:700}
+.cta{background:var(--green);color:#fff;text-align:center}
+.cta p{margin:16px auto 28px;max-width:560px}
+.cta .btn{margin:6px;border-color:#fff}
+.cta .btn-primary{border-color:var(--orange-dark)}
+.cta .btn-ghost:hover{background:#fff;color:var(--green)}
+@media(max-width:980px){
+ .burger{display:block}
+ .bar .btn{display:none}
+ nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none}
+ nav.open{display:block}
+ nav ul{flex-direction:column;gap:0;padding:12px var(--pad)}
+}
+/* ===== FIN DU BLOC COMMUN ===== */
+
+.intro{padding-block:clamp(40px,6vw,88px)}
+.crumb{font-size:.85rem;color:var(--muted);margin-bottom:20px}
+.intro p{max-width:620px;color:var(--muted);margin-top:20px;font-size:1.1rem}
+.intro .btn{margin-top:28px}
+.ph{background:linear-gradient(135deg,#cfc8bc,#8c9a8f);overflow:hidden;border-radius:6px}
+.ph img{width:100%;height:100%;object-fit:cover}
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--line);padding-block:20px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{color:var(--muted);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;list-style:none;margin-top:32px}.cards li{border-top:2px solid var(--green);padding-top:18px}.cards p,.text{color:var(--muted);margin-top:8px}.text{max-width:720px}
+.banner{height:clamp(260px,45vw,520px)}#methode{scroll-margin-top:76px}.timeline{list-style:none;margin-top:36px;max-width:860px}.timeline li{display:grid;grid-template-columns:64px 1fr;gap:16px;border-top:1px solid var(--line);padding-block:28px}.timeline b{color:var(--orange-dark);font-size:1.5rem}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<!-- ===== HEADER COMMUN ===== -->
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="index.html">
+   <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#2C4C3B"/><path d="M6 17L16 8l10 9M10 15v10h12V15" fill="none" stroke="#F9F8F6" stroke-width="2.5"/></svg>
+   BâtiPro
+  </a>
+  <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Navigation principale">
+   <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="realisations.html">Réalisations</a></li>
+    <li><a href="a-propos.html" aria-current="page">À propos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+   </ul>
+  </nav>
+  <a class="btn btn-primary" href="contact.html">Demander une soumission</a>
+ </div>
+</header>
+
+<main id="main">
+<section class="wrap intro"><div><p class="crumb"><a href="index.html">Accueil</a> / À propos</p></div><h1>Une équipe engagée dans vos projets de rénovation</h1><p>BâtiPro est une entreprise fictive créée pour cette démonstration.</p></section><div class="wrap"><div class="ph banner"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1600&q=75&auto=format&fit=crop" alt="Plans de projet (illustration)" width="1600" height="900" loading="lazy"></div></div><section class="wrap section"><h2>Notre mission</h2><p class="text">Simplifier vos travaux grâce à une communication claire, une soumission compréhensible et un travail soigné.</p><ul class="cards"><li><h3>Transparence</h3><p>Des explications claires sur les travaux et le budget.</p></li><li><h3>Qualité</h3><p>Un travail soigné et vérifié.</p></li><li><h3>Engagements</h3><p>Ce qui est convenu est écrit et suivi.</p></li><li><h3>Communication</h3><p>Des nouvelles régulières pendant le chantier.</p></li></ul></section><section class="white section"><div class="wrap"><h2>L'équipe</h2><ul class="cards"><li><h3>Responsable de projet</h3><p>Votre contact principal, de la visite à la réception.</p></li><li><h3>Chef de chantier</h3><p>Organise les travaux sur place et coordonne les intervenants.</p></li><li><h3>Équipe de réalisation</h3><p>Exécute les travaux selon la soumission.</p></li></ul></div></section><section id="methode" class="wrap section"><h2>Notre méthode, étape par étape</h2><ol class="timeline"><li><b>01</b><div><h3>Visite technique et étude</h3><p><strong>Nous :</strong> Analyse des besoins et des contraintes.</p><p><strong>Vous :</strong> Vos idées et les documents disponibles.</p><p><strong>Résultat :</strong> Un projet bien défini.</p></div></li><li><b>02</b><div><h3>Soumission détaillée</h3><p><strong>Nous :</strong> Description des prestations, budget et échéancier.</p><p><strong>Vous :</strong> Vos questions et vos choix.</p><p><strong>Résultat :</strong> Une soumission approuvée.</p></div></li><li><b>03</b><div><h3>Préparation et autorisations</h3><p><strong>Nous :</strong> Démarches et organisation du chantier.</p><p><strong>Vous :</strong> Les accès et les signatures nécessaires.</p><p><strong>Résultat :</strong> Un chantier prêt.</p></div></li><li><b>04</b><div><h3>Réalisation des travaux</h3><p><strong>Nous :</strong> Exécution et suivi régulier.</p><p><strong>Vous :</strong> Des décisions rapides au besoin.</p><p><strong>Résultat :</strong> Des travaux conformes à la soumission.</p></div></li><li><b>05</b><div><h3>Réception</h3><p><strong>Nous :</strong> Inspection et vérification des finitions.</p><p><strong>Vous :</strong> Votre présence à la visite finale.</p><p><strong>Résultat :</strong> Un chantier remis, avec les documents applicables.</p></div></li></ol><h3>Modifications en cours de chantier</h3><p class="text">Toute modification peut changer le budget et l'échéancier. Elle doit être décrite et approuvée par écrit avant d'être réalisée.</p></section><section class="cta section"><div class="wrap"><h2>Démarrer mon projet</h2><p>Rencontrons-nous pour en parler.</p><a class="btn btn-primary" href="contact.html">Demander une soumission</a><a class="btn btn-ghost" href="tel:+15145550142">514 555-0142</a></div></section>
+</main>
+
+<!-- ===== FOOTER COMMUN (coordonnées fictives) ===== -->
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div><h3>BâtiPro Rénovation</h3><p>Rénovation résidentielle et commerciale à Montréal.</p></div>
+   <div><h3>Navigation</h3><ul><li><a href="services.html">Services</a></li><li><a href="realisations.html">Réalisations</a></li><li><a href="a-propos.html">À propos</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+   <div><h3>Contact</h3><ul><li><a href="tel:+15145550142">514 555-0142</a></li><li><a href="https://wa.me/15145550142" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:soumission@batipro.example">soumission@batipro.example</a></li><li>Lundi au vendredi, 8 h à 17 h</li></ul></div>
+   <div><h3>Informations</h3><ul><li><a href="legal.html#confidentialite">Confidentialité</a></li><li><a href="legal.html#mentions">Mentions légales</a></li></ul></div>
+  </div>
+  <p class="copy">© <span id="year">2026</span> BâtiPro Rénovation. Site de démonstration : coordonnées, projets, chiffres et avis fictifs.</p>
+ </div>
+</footer>
+<a class="wa" href="https://wa.me/15145550142?text=Bonjour%2C%20je%20souhaite%20une%20soumission." target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+/* ===== JS COMMUN ===== */
+const header=document.querySelector('header'),burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>10),{passive:true});
+function setMenu(open){menu.classList.toggle('open',open);burger.setAttribute('aria-expanded',open)}
+burger.addEventListener('click',()=>setMenu(!menu.classList.contains('open')));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);burger.focus()}});
+document.getElementById('year').textContent=new Date().getFullYear();
+
+</script>
+</body>
+</html>
